@@ -8,7 +8,7 @@ paths:
 
 - **BAP-174** `/situacao` follows mockups 03 and 03b, with no `ORG-xxxx` code: the footer asks to quote the CNPJ instead.
 - **BAP-175** No "Fazer novo cadastro" button on the rejected state.
-- **BAP-176** The hero text does not promise an e-mail, since no notification exists.
+- **BAP-176** The pending hero text says the owner gets an e-mail when there is an answer, as in mockup 03; the rejected text has no e-mail mention, as in mockup 03b.
 - **BAP-177** A load error state is a toast with the API message plus a block with "Tentar de novo".
 - **BAP-178** The time column of the current step reads "agora" and its three bars are static.
 - **BAP-179** The current analysis step keeps the lemon-lime circle of the mockup because it is the in-progress state.

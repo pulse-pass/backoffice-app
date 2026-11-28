@@ -137,8 +137,8 @@ export function OrganizerActions({
           </Button>
         </div>
         <p className="body-s border-l-2 border-accent-live pl-md text-text-secondary">
-          Aprovar libera o acesso da dona. Reprovar mantém a conta bloqueada e mostra o motivo na tela de
-          situação.
+          Aprovar libera o acesso da dona e avisa por e-mail. Reprovar mantém a conta bloqueada e envia o
+          motivo por e-mail.
         </p>
       </section>
     )
