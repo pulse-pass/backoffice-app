@@ -67,7 +67,7 @@ paths:
 - **BAP-372** When the removal answers 422 `ORG00007`, the toast shows the API message, the detail closes and the tab reloads, because the company is already `DELETED` and only the access revocation failed.
 - **BAP-152** An owner in that status sees the awaiting approval state in `/situacao`.
 - **BAP-153** The reason is chosen in a `Select` fed by the reasons table, not free text; the removal has no reason field.
-- **BAP-154** The footnote promises no e-mail ("mostra o motivo na tela de situação").
+- **BAP-154** The footnote deviates from mockup 08: it leaves out the members, who do not exist yet, and also mentions the approval e-mail, since the owner gets one in both cases; the rejection sentence is the mockup's ("Aprovar libera o acesso da dona e avisa por e-mail. Reprovar mantém a conta bloqueada e envia o motivo por e-mail.").
 - **BAP-155** The removal alert text does not mention members, events or the audit ("A dona deixa de entrar no backoffice. A empresa fica na aba Removidos.").
 - **BAP-156** "Remover empresa" comes before the confirmation block, which the mockup shows already open; Aprovar has no confirmation.
 - **BAP-157** Reprovar without a reason shows the local error "Selecione o motivo para reprovar." on the `Select` and moves the focus to it.

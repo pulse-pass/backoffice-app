@@ -20,7 +20,7 @@ export function StatusHero({ isRejected, hasReason, createdAt, companyName }: St
       <p className="body-m mt-md text-text-inverse-secondary">
         {isRejected
           ? `A administração da PulsePass analisou os dados da ${companyName} e não aprovou o cadastro.${hasReason ? ' O motivo está abaixo.' : ''} Sem aprovação, o acesso às funções de organizador continua bloqueado.`
-          : `A administração da PulsePass está conferindo os dados da ${companyName}. Até lá, o acesso às funções de organizador fica bloqueado.`}
+          : `A administração da PulsePass está conferindo os dados da ${companyName}. Você recebe um e-mail quando houver resposta; até lá, o acesso às funções de organizador fica bloqueado.`}
       </p>
       <DotRow className="mt-lg" />
     </section>
