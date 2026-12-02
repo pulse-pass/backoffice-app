@@ -10,7 +10,7 @@ paths:
 
 ## Pages
 
-- **BAP-280** `page.tsx` is the client container (`'use client'`) and holds only the state and the handlers (`handleChange`, `handleBlur`, `handleSubmit`...).
+- **BAP-280** `page.tsx` is the client container (`'use client'`) and holds only the state and the handlers (`handleChange`, `handleBlur`, `handleSubmit`...); the exception is routes that share the same form (`/eventos/novo` and `/eventos/[eventKey]`): their `page.tsx` are thin and render a container in `components/` that holds the state, typed in `components/<x>.types.ts` instead of `page.types.ts` (BAP-286, BAP-378).
 - **BAP-281** Validation, masks and request mapping come from the form object and API calls from `<resource>Api`; a page never parses an error by itself.
 - **BAP-282** A page has a single `useState`: one object grouped by context and typed as `<Page>PageState` in `page.types.ts` (`{ form: { data, errors, touched }, submission: { isSubmitting } }`).
 - **BAP-283** Update it with the functional form `setState((current) => ...)`, so related fields change together.

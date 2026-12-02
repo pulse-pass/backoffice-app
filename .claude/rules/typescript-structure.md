@@ -9,7 +9,7 @@ paths:
 
 ## Stack
 
-- **BAP-343** Next.js 16 (App Router, `src/`), React 19, TypeScript strict, Tailwind CSS 4, MobX 7 + `mobx-react-lite`, axios and Sonner (toasts).
+- **BAP-343** Next.js 16 (App Router, `src/`), React 19, TypeScript strict, Tailwind CSS 4, MobX 7 + `mobx-react-lite`, axios, Sonner (toasts) and `@base-ui/react` (only for accessible primitives that have no native element, such as the `Combobox`).
 - **BAP-344** No form library and no mask library: forms and masks are written by hand.
 
 ## Folders
