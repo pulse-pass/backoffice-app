@@ -46,7 +46,7 @@ paths:
 - **BAP-223** `src/services/<resource>/<resource>.errors.ts` holds `<RESOURCE>_ERRORS`, keyed by the route method of `<resource>.api.ts` and then by outcome.
 - **BAP-224** Each outcome is a list that only references `API_ERRORS` and `<SERVICE>_ERRORS` (never a `{ status, code }` literal), typed with `satisfies Record<string, Record<string, ExpectedApiError[]>>`.
 - **BAP-225** Only the errors a decision in the front uses are declared, and they are added when that decision is written; errors that are only shown in a toast are never mapped.
-- **BAP-226** Outcomes use a fixed vocabulary: `invalid` (400, request or document not valid), `rejected` (identity or session refused: 400 blank token, 401), `conflict` (409, already exists), `failed` (422, a dependency failed).
+- **BAP-226** Outcomes use a fixed vocabulary: `invalid` (400, request or document not valid), `rejected` (identity or session refused: 400 blank token, 401), `notFound` (404, the resource does not exist), `conflict` (409, already exists), `failed` (422, a dependency failed).
 - **BAP-227** The generic errors every route may answer (`forbidden` for CSRF, `internal`, network) are not repeated per route.
 - **BAP-228** Methods and outcomes are in alphabetical order.
 - **BAP-229** A caller checks `isExpectedApiError(error, SESSION_ERRORS.refreshSession.rejected)`; a check that is not about one route uses `API_ERRORS` directly (`[API_ERRORS.unauthorized]` in the interceptor).
